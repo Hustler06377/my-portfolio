@@ -76,6 +76,21 @@ function App() {
               <a href="#contact" className="secondary-btn">
                 Get in touch
               </a>
+
+              <a
+                href="/Ephrem_Fasil_CV.pdf"
+                className="secondary-btn"
+                download="Ephrem_Fasil_CV.pdf"
+                style={{
+                  display: 'inline-flex',
+                  visibility: 'visible',
+                  opacity: 1,
+                  position: 'relative',
+                  zIndex: 10
+                }}
+              >
+                Download CV ↓
+              </a>
             </div>
 
             <div className="hero-socials">
