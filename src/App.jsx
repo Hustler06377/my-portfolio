@@ -23,15 +23,6 @@ function App() {
         'A platform designed to connect customers with local service providers through a centralized service management system.',
       technologies: ['React', 'Python', 'Flask', 'SQL'],
       status: 'In Development'
-    },
-    {
-      number: '02',
-      name: 'Personal Portfolio',
-      type: 'Frontend Development',
-      description:
-        'A responsive personal portfolio showcasing my technical skills, development experience and software projects.',
-      technologies: ['React', 'JavaScript', 'CSS'],
-      status: 'Building'
     }
   ]
 
@@ -46,7 +37,7 @@ function App() {
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
-          <a href="#experience">Experience</a>
+          <a href="#experience">Journey</a>
           <a href="#contact" className="nav-contact">
             Contact Me ↗
           </a>
@@ -71,10 +62,10 @@ function App() {
             </h1>
 
             <p className="hero-description">
-              I'm Ephrem, an Information Technology student
-              and aspiring software developer focused on
-              building modern web applications using React,
-              Python and Flask.
+              I'm Ephrem, an Information Technology graduate
+              from Debre Berhan University and an aspiring
+              software developer focused on building modern
+              web applications using React, Python and Flask.
             </p>
 
             <div className="hero-buttons">
@@ -108,6 +99,7 @@ function App() {
                   <i></i>
                   <i></i>
                 </div>
+
                 <span>developer.js</span>
               </div>
 
@@ -115,26 +107,35 @@ function App() {
                 <p>
                   <span className="purple">const</span> developer = {'{'}
                 </p>
+
                 <p className="indent">
                   name: <span className="green">'Ephrem'</span>,
                 </p>
+
                 <p className="indent">
                   role: <span className="green">'Web Developer'</span>,
                 </p>
+
                 <p className="indent">skills: [</p>
+
                 <p className="indent2">
                   <span className="orange">'React'</span>,
                 </p>
+
                 <p className="indent2">
                   <span className="orange">'Python'</span>,
                 </p>
+
                 <p className="indent2">
                   <span className="orange">'Flask'</span>
                 </p>
+
                 <p className="indent">],</p>
+
                 <p className="indent">
                   mindset: <span className="green">'Always learning'</span>
                 </p>
+
                 <p>{'}'}</p>
               </div>
 
@@ -152,16 +153,17 @@ function App() {
           <h2>More than just writing code.</h2>
 
           <p className="section-description">
-            I have an Information Technology background and
-            practical experience in web development. I enjoy
-            solving problems, learning new technologies and
-            turning ideas into useful digital products.
+            I am an Information Technology graduate from
+            Debre Berhan University with practical experience
+            in web development. I enjoy solving problems,
+            learning new technologies and turning ideas into
+            useful digital products.
           </p>
 
           <div className="about-stats">
             <div>
               <h3>IT</h3>
-              <p>Academic Background</p>
+              <p>University Graduate</p>
             </div>
 
             <div>
@@ -211,6 +213,7 @@ function App() {
               <article className="project-card" key={project.number}>
                 <div className="project-top">
                   <span>{project.number} / PROJECT</span>
+
                   <span className="project-status">
                     {project.status}
                   </span>
@@ -236,11 +239,32 @@ function App() {
           </div>
         </section>
 
-        {/* EXPERIENCE SECTION */}
+        {/* EDUCATION & EXPERIENCE SECTION */}
         <section className="experience section" id="experience">
-          <p className="section-label">04 / EXPERIENCE</p>
+          <p className="section-label">04 / MY JOURNEY</p>
 
-          <h2>Where I've developed my skills.</h2>
+          <h2>Education & Experience.</h2>
+
+          <p className="section-description">
+            My academic background and practical experience
+            have helped shape my journey in technology.
+          </p>
+
+          <div className="experience-card">
+            <div>
+              <p className="project-type">EDUCATION</p>
+
+              <h3>Debre Berhan University</h3>
+
+              <p>Bachelor's Degree in Information Technology</p>
+
+              <p>Graduate</p>
+            </div>
+
+            <span className="experience-tag">
+              Academic Background
+            </span>
+          </div>
 
           <div className="experience-card">
             <div>
@@ -249,6 +273,11 @@ function App() {
               <h3>Eagle I Consultancy & Tech PLC</h3>
 
               <p>Web Development Experience</p>
+
+              <p>
+                Frontend Development, API Development,
+                Testing and Documentation.
+              </p>
             </div>
 
             <span className="experience-tag">
